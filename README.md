@@ -2,6 +2,8 @@
 
 Plataforma de gestión de finanzas personales con API REST documentada y frontend integrado.
 
+> **¿Buscas la app para celular?** Esta es la versión web. La app de Android está en [JUNI00R89/cero](https://github.com/JUNI00R89/cero), con fotos y el [APK para descargar](https://github.com/JUNI00R89/cero/releases/latest).
+
 ## Descripción
 
 Cero permite a los usuarios administrar cuentas, categorías, movimientos, presupuestos y metas de ahorro de forma segura. Incluye autenticación JWT, control de permisos por rol (admin/usuario) y protección de propiedad de datos.
